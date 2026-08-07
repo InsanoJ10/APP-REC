@@ -35,8 +35,11 @@ export default function Cover() {
 
       <View style={styles.content}>
         <GlassCard style={styles.hero}>
-          <Text style={styles.appName}>MathGlass</Text>
-          <Text style={styles.tagline}>Calculadora com toque de vidro</Text>
+          <Text style={styles.appName}>Calculo tranparente</Text>
+          <Text style={styles.tagline}>Calculadora</Text>
+          <Text style={styles.tagline2}>com</Text>
+          <Text style={styles.tagline3}>toque</Text>
+          <Text style={styles.tagline4}>de vidro</Text>
         </GlassCard>
 
         <Pressable
@@ -74,12 +77,27 @@ const styles = StyleSheet.create({
   appName: {
     fontSize: 34,
     fontWeight: "700",
-    color: colors.textPrimary,
+    color: "#005742",
     letterSpacing: 0.5,
   },
   tagline: {
     fontSize: 14,
-    color: colors.textSecondary,
+    color: "#d12121",
+    marginTop: 8,
+  },
+  tagline2: {
+    fontSize: 14,
+    color: "#3256b9",
+    marginTop: 8,
+  },
+  tagline3: {
+    fontSize: 14,
+    color: "#ff6600",
+    marginTop: 8,
+  },
+  tagline4: {
+    fontSize: 14,
+    color: "#9900ff",
     marginTop: 8,
   },
   cta: {

@@ -6,7 +6,7 @@ export const colors = {
   glassBorder: "rgb(0, 0, 0)",
   textPrimary: "#000000",
   textSecondary: "rgb(0, 0, 0)",
-  accent: "#000000",
+  accent: "#ff0000",
 };
 
 export const operations = {

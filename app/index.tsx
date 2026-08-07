@@ -83,7 +83,7 @@ const styles = StyleSheet.create({
     marginTop: 8,
   },
   cta: {
-    backgroundColor: "rgba(0, 0, 0, 0.2)",
+    backgroundColor: "#005742",
     borderWidth: 1,
     borderColor: colors.glassBorder,
     borderRadius: 20,

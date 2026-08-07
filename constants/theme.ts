@@ -1,3 +1,5 @@
+import { ImageBackground } from "react-native";
+
 export const colors = {
   background: ["#005742", "#ffffff", "#005742"] as const,
   glassFill: "#005742",
@@ -8,8 +10,8 @@ export const colors = {
 };
 
 export const operations = {
-  soma: { symbol: "+", label: "Soma", accent: "#ff0000" },
-  subtracao: { symbol: "−", label: "Subtração", accent: "#0044ff" },
+  soma: { symbol: "+", label: "Soma", accent: "#d12121" },
+  subtracao: { symbol: "−", label: "Subtração", accent: "#3256b9" },
   multiplicacao: { symbol: "×", label: "Multiplicação", accent: "#ff6600" },
   divisao: { symbol: "÷", label: "Divisão", accent: "#9900ff" },
 };

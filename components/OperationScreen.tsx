@@ -137,7 +137,7 @@ const styles = StyleSheet.create({
     marginTop: 12,
   },
   input: {
-    backgroundColor: "rgba(255,255,255,0.12)",
+    backgroundColor: "rgba(255, 0, 0, 0.12)",
     borderRadius: 16,
     paddingHorizontal: 16,
     paddingVertical: 14,

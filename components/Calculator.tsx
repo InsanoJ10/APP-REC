@@ -199,7 +199,7 @@ const styles = StyleSheet.create({
     backgroundColor: "rgba(255,255,255,0.22)",
   },
   utilityKey: {
-    backgroundColor: "rgba(255,255,255,0.08)",
+    backgroundColor: "rgba(255, 0, 0, 0.08)",
   },
   keyText: {
     color: colors.textPrimary,
